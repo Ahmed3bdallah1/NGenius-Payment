@@ -1,0 +1,31 @@
+name: ngenius_payment
+description: N-Genius native card payments with direct sandbox order creation and a backend-ready order seam.
+version: 0.1.0
+homepage:
+publish_to: "none"
+
+environment:
+  sdk: ^3.7.2
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  logger: ^2.5.0
+  plugin_platform_interface: ^2.0.2
+  webview_flutter: ^4.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.magicclean.ngenius_payment
+        pluginClass: NgeniusPaymentPlugin
+      ios:
+        pluginClass: NgeniusPaymentPlugin
