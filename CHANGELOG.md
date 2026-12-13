@@ -1,3 +1,8 @@
 ## 0.0.1
 
-* TODO: Describe initial release.
+* Test version
+
+## 1.1.2
+
+* initial release of the package
+

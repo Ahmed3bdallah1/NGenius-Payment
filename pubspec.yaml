@@ -1,8 +1,7 @@
 name: ngenius_payment
-description: N-Genius native card payments with direct sandbox order creation and a backend-ready order seam.
-version: 0.1.0
-homepage:
-publish_to: "none"
+description: N-Genius native card payments with direct sandbox & Production ready orders creation and a backend-ready order seam.
+version: 1.1.2
+homepage: https://github.com/Ahmed3bdallah1/NGenius-Payment
 
 environment:
   sdk: ^3.7.2

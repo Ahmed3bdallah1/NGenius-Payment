@@ -5,7 +5,6 @@ import 'package:flutter/services.dart';
 
 const _channel = MethodChannel('ngenius_payment');
 
-/// iOS PassKit bridge. Returns null when the payer cancels the Apple sheet.
 class NgeniusApplePay {
   const NgeniusApplePay._();
 
@@ -21,7 +20,6 @@ class NgeniusApplePay {
     }
   }
 
-  /// The Apple Pay `paymentData` object, or null if the payer cancelled.
   static Future<Map<String, dynamic>?> authorize({
     required String merchantId,
     required double amount,
@@ -53,7 +51,6 @@ class NgeniusApplePay {
   }
 }
 
-/// Official PassKit button. Taps are delivered through [onPressed].
 class NgeniusApplePayButton extends StatefulWidget {
   final VoidCallback? onPressed;
 

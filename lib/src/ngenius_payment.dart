@@ -8,7 +8,6 @@ import 'order/ngenius_order_source.dart';
 import 'sync/payment_result_sync.dart';
 import 'ui/payment_sheet.dart';
 
-/// Facade used by MagicClean to run a native N-Genius card payment.
 class NgeniusPayment {
   NgeniusPayment._();
 
@@ -18,7 +17,6 @@ class NgeniusPayment {
   NgeniusOrderSource? _orderSource;
   PaymentResultSync _sync = const NoOpPaymentResultSync();
 
-  /// Call once at app start (optional if dart-defines are set).
   void configure({
     NgeniusConfig? config,
     NgeniusOrderSource? orderSource,
@@ -34,7 +32,6 @@ class NgeniusPayment {
   NgeniusOrderSource get _source =>
       _orderSource ?? DirectNgeniusOrderSource(_config);
 
-  /// Creates the gateway order, then opens the themed payment bottom sheet.
   Future<NgeniusPaymentResult> pay(
     NgeniusPayRequest request, {
     required BuildContext context,
